@@ -1,178 +1,106 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NTHVJ5BX"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-</script>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title> CUSTOMER 24X7NUMBER Refund & Return Information</title>
-<meta name="description" content="Independent general shopping refund and return information assistance.">
-
-<style>
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
-  color: #172554;
-}
-
-header {
-  background: #123b75;
-  color: dark;
-  padding: 30px 15px;
-  text-align: center;
-}
-
-header p { color: white; }
-
-.hero-image {
-  text-align: center;
-  padding: 15px;
-}
-
-.hero-image img {
-  width: 100%;
-  max-width: 700px;
-  height: auto;
-  border-radius: 12px;
-}
-
-main {
-  max-width: 700px;
-  margin: 25px auto;
-  padding: 25px;
-  background: white;
-  border-radius: 14px;
-  box-shadow: 0 4px 18px #0001;
-}
-
-h2 { color: #123b75; }
-
-p {
-  line-height: 1.7;
-  color: #475569;
-}
-
-section { margin-bottom: 28px; }
-
-.call {
-  display: inline-block;
-  background: #16a34a;
-  color: white;
-  padding: 16px 30px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-size: 19px;
-  font-weight: bold;
-  margin: 15px 0;
-}
-
-.services {
-  text-align: left;
-  line-height: 2;
-}
-
-footer {
-  text-align: center;
-  padding: 20px;
-  color: #64748b;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop products from our independent online store. Browse products and contact us for availability and orders.">
+  <title>My Shopping Store</title>
+  <style>
+    :root{--ink:#172033;--muted:#647084;--brand:#2457d6;--soft:#f4f6fb;--line:#e5e9f2}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+    a{color:inherit;text-decoration:none} .top{background:#172b4d;color:#fff;text-align:center;padding:9px 14px;font-size:13px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px max(5%,calc((100% - 1120px)/2));border-bottom:1px solid var(--line)}
+    .logo{font-size:22px;font-weight:800;letter-spacing:.2px}.logo span{color:var(--brand)}
+    nav{display:flex;gap:22px;font-size:14px;color:#38445a}
+    .hero{background:linear-gradient(120deg,#edf3ff,#f8faff);padding:65px 20px;text-align:center}
+    .hero small{color:var(--brand);font-weight:700;text-transform:uppercase;letter-spacing:1.5px}
+    .hero h1{font-size:clamp(30px,5vw,48px);margin:14px 0 12px}.hero p{color:var(--muted);max-width:600px;margin:0 auto 24px;line-height:1.6}
+    .btn{display:inline-block;background:var(--brand);color:#fff;padding:12px 19px;border-radius:7px;border:0;font-weight:700;cursor:pointer}
+    .wrap{max-width:1120px;margin:auto;padding:48px 20px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:22px}
+    h2{font-size:27px;margin:0 0 8px}.sub{color:var(--muted);margin:0;line-height:1.5}
+    .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .product{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+    .photo{height:190px;background:#f0f2f7;display:flex;align-items:center;justify-content:center;color:#8993a5;font-size:13px}
+    .photo img{width:100%;height:100%;object-fit:cover}
+    .details{padding:15px}.details h3{margin:0 0 8px;font-size:17px}.details p{margin:0 0 12px;color:var(--muted);font-size:13px;line-height:1.5}
+    .price{font-weight:800;margin-bottom:13px}.buy{width:100%;text-align:center}
+    .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .info{background:var(--soft);padding:22px;border-radius:12px}.info h3{margin:0 0 9px}.info p{color:var(--muted);font-size:14px;line-height:1.65;margin:0}
+    .contact{background:#172b4d;color:#fff;border-radius:14px;padding:30px;text-align:center}.contact p{color:#d9e1f2;line-height:1.6}
+    footer{background:#101d33;color:#dce4f3;padding:30px 20px;text-align:center;font-size:13px;line-height:2}
+    footer a{margin:0 8px;text-decoration:underline}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.info-grid{grid-template-columns:1fr}header{flex-direction:column}nav{flex-wrap:wrap;justify-content:center;gap:14px}}
+    @media(max-width:430px){.grid{grid-template-columns:1fr}.photo{height:220px}.section-head{display:block}}
+  </style>
 </head>
-
 <body>
+  <div class="top">Welcome to our independent online store</div>
+  <header>
+    <a class="logo" href="#home">MY <span>STORE</span></a>
+    <nav>
+      <a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<header>
-<h1>Refund & Return Information Assistance</h1>
-<p>Independent General Shopping Information Service</p>
-</header>
-<main>
+  <main>
+    <section class="hero" id="home">
+      <small>Our online store</small>
+      <h1>Find products for everyday life</h1>
+      <p>Browse our product collection. Check product details and contact us to confirm availability, price and ordering.</p>
+      <a class="btn" href="#products">Explore Products</a>
+    </section>
 
-<section>
-<h2>Welcome</h2>
-<p>
-Welcome to our independent information assistance service.
-We provide general guidance about shopping-related refund
-and return processes.
-</p>
-<a class="call" href="tel:9973991384">☎ CALL NOW</a>
-</section>
+    <section class="wrap" id="products">
+      <div class="section-head">
+        <div><h2>Featured Products</h2><p class="sub">Replace these sample items with products you actually sell.</p></div>
+      </div>
+      <div class="grid">
+        <article class="product">
+          <div class="photo">Add product photo</div>
+          <div class="details"><h3>Product Name 1</h3><p>Write an accurate description, size, colour or key details.</p><div class="price">₹ Add price</div><a class="btn buy" href="tel:9973991384">Enquire / Order</a></div>
+        </article>
+        <article class="product">
+          <div class="photo">Add product photo</div>
+          <div class="details"><h3>Product Name 2</h3><p>Write an accurate description, size, colour or key details.</p><div class="price">₹ Add price</div><a class="btn buy" href="tel:9973991384">Enquire / Order</a></div>
+        </article>
+        <article class="product">
+          <div class="photo">Add product photo</div>
+          <div class="details"><h3>Product Name 3</h3><p>Write an accurate description, size, colour or key details.</p><div class="price">₹ Add price</div><a class="btn buy" href="tel:9973991384">Enquire / Order</a></div>
+        </article>
+        <article class="product">
+          <div class="photo">Add product photo</div>
+          <div class="details"><h3>Product Name 4</h3><p>Write an accurate description, size, colour or key details.</p><div class="price">₹ Add price</div><a class="btn buy" href="tel:9973991384">Enquire / Order</a></div>
+        </article>
+      </div>
+    </section>
 
-<section>
-<h2>Our Services</h2>
-<ul class="services">
-<li>General refund process information</li>
-<li>Return policy guidance</li>
-<li>Understanding refund status information</li>
-<li>General shopping app refund guidance</li>
-<li>Return and replacement policy information</li>
-</ul>
-</section>
+    <section class="wrap" id="about">
+      <h2>About Our Store</h2>
+      <p class="sub">We are an independent seller. Add your real business background, the products you sell, and the areas you serve. Do not claim to represent another company or marketplace unless you are authorised to do so.</p>
+    </section>
 
-<section>
-<h2>About Us</h2>
-<p>
-We are an independent information assistance service.
-Our purpose is to help customers understand general
-shopping refund and return procedures.
-</p>
-</section>
+    <section class="wrap">
+      <div class="info-grid">
+        <div class="info"><h3>Shipping & Delivery</h3><p>Publish your actual delivery areas, charges, dispatch time and delivery estimates here.</p></div>
+        <div class="info"><h3>Returns & Refunds</h3><p>Explain your real return eligibility, time limits, refund method and process here.</p></div>
+        <div class="info"><h3>Privacy</h3><p>Explain what customer information you collect, how you use it and how customers can contact you about it.</p></div>
+      </div>
+    </section>
 
-<section>
-<h2>Privacy Policy</h2>
-<p>
-This website does not contain a customer information
-submission form. If you contact us by phone, information
-you voluntarily share will be used to respond to your
-enquiry. Please do not share passwords, OTPs, card details
-or banking credentials.
-</p>
-</section>
+    <section class="wrap" id="contact">
+      <div class="contact">
+        <h2>Contact Our Store</h2>
+        <p>For product questions and orders, contact our store directly.</p>
+        <a class="btn" href="tel:9973991384">Call 9973991384</a>
+        <p>Business email: Add your real business email<br>Business address: Add your real business address</p>
+      </div>
+    </section>
+  </main>
 
-<section>
-<h2>Disclaimer</h2>
-<p>
-We are an independent information assistance service.
-We are not affiliated with, authorized by, or the official
-customer support service of any shopping company or app.
-We cannot access customer accounts, issue refunds,
-or process returns on behalf of shopping platforms.
-Customers should contact the relevant shopping platform
-for official account, order and refund support.
-</p>
-</section>
-
-<section>
-<h2>Terms & Conditions</h2>
-<p>
-Our service provides general information only.
-Refund approvals, return eligibility and processing times
-are determined by the respective shopping platform.
-We do not guarantee refund approvals or processing.
-</p>
-</section>
-
-<section>
-<h2>Contact Us</h2>
-<p>Phone: 9973991384</p>
-<a class="call" href="tel:9973991384">☎ Contact Us</a>
-</section>
-
-</main>
-
-<footer>
-<p>Independent Shopping Information Assistance</p>
-<p>© 2026 All Rights Reserved</p>
-</footer>
-
+  <footer>
+    <div>MY STORE · Independent Online Store</div>
+    <div><a href="#about">About</a><a href="#contact">Contact</a><a href="#products">Products</a></div>
+    <div>© 2026 My Store. All rights reserved.</div>
+  </footer>
 </body>
 </html>
