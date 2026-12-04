@@ -1,106 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shop products from our independent online store. Browse products and contact us for availability and orders.">
-  <title>My Shopping Store</title>
-  <style>
-    :root{--ink:#172033;--muted:#647084;--brand:#2457d6;--soft:#f4f6fb;--line:#e5e9f2}
-    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
-    a{color:inherit;text-decoration:none} .top{background:#172b4d;color:#fff;text-align:center;padding:9px 14px;font-size:13px}
-    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px max(5%,calc((100% - 1120px)/2));border-bottom:1px solid var(--line)}
-    .logo{font-size:22px;font-weight:800;letter-spacing:.2px}.logo span{color:var(--brand)}
-    nav{display:flex;gap:22px;font-size:14px;color:#38445a}
-    .hero{background:linear-gradient(120deg,#edf3ff,#f8faff);padding:65px 20px;text-align:center}
-    .hero small{color:var(--brand);font-weight:700;text-transform:uppercase;letter-spacing:1.5px}
-    .hero h1{font-size:clamp(30px,5vw,48px);margin:14px 0 12px}.hero p{color:var(--muted);max-width:600px;margin:0 auto 24px;line-height:1.6}
-    .btn{display:inline-block;background:var(--brand);color:#fff;padding:12px 19px;border-radius:7px;border:0;font-weight:700;cursor:pointer}
-    .wrap{max-width:1120px;margin:auto;padding:48px 20px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:22px}
-    h2{font-size:27px;margin:0 0 8px}.sub{color:var(--muted);margin:0;line-height:1.5}
-    .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-    .product{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
-    .photo{height:190px;background:#f0f2f7;display:flex;align-items:center;justify-content:center;color:#8993a5;font-size:13px}
-    .photo img{width:100%;height:100%;object-fit:cover}
-    .details{padding:15px}.details h3{margin:0 0 8px;font-size:17px}.details p{margin:0 0 12px;color:var(--muted);font-size:13px;line-height:1.5}
-    .price{font-weight:800;margin-bottom:13px}.buy{width:100%;text-align:center}
-    .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .info{background:var(--soft);padding:22px;border-radius:12px}.info h3{margin:0 0 9px}.info p{color:var(--muted);font-size:14px;line-height:1.65;margin:0}
-    .contact{background:#172b4d;color:#fff;border-radius:14px;padding:30px;text-align:center}.contact p{color:#d9e1f2;line-height:1.6}
-    footer{background:#101d33;color:#dce4f3;padding:30px 20px;text-align:center;font-size:13px;line-height:2}
-    footer a{margin:0 8px;text-decoration:underline}
-    @media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.info-grid{grid-template-columns:1fr}header{flex-direction:column}nav{flex-wrap:wrap;justify-content:center;gap:14px}}
-    @media(max-width:430px){.grid{grid-template-columns:1fr}.photo{height:220px}.section-head{display:block}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Browse products from My Shopping Store. Contact us to confirm product availability and place an order.">
+<title>My Shopping Store | Online Shopping</title>
+<style>
+:root{--navy:#092b61;--blue:#0756c9;--orange:#ff7a00;--ink:#14233b;--muted:#64748b;--line:#e4eaf3;--bg:#f5f8fd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{text-decoration:none;color:inherit}button{font:inherit;cursor:pointer}
+.topline{background:var(--navy);color:white;text-align:center;padding:8px 12px;font-size:13px}
+.header{max-width:1200px;margin:auto;padding:16px 22px;display:flex;align-items:center;gap:24px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;min-width:220px}.brandmark{width:48px;height:48px;border-radius:14px;background:linear-gradient(145deg,#ff9a18,#ff6a00);display:grid;place-items:center;color:#fff;font-size:27px;box-shadow:0 5px 14px #ff9a1844}
+.brandname{font-size:23px;font-weight:800;line-height:1.05;color:var(--navy)}.brandname span{color:var(--orange)}.tagline{font-size:11px;color:var(--muted);margin-top:5px}
+.search{flex:1;display:flex;max-width:430px;border:1px solid #d7dfec;border-radius:9px;overflow:hidden}.search input{border:0;outline:0;padding:12px;width:100%;font-size:14px}.search button{border:0;background:var(--blue);color:#fff;padding:0 17px;font-size:19px}
+.header-actions{font-weight:700;color:var(--navy);white-space:nowrap}
+.nav{background:var(--navy);color:white}.navin{max-width:1200px;margin:auto;padding:0 22px;display:flex;gap:0;overflow:auto}.nav a{padding:15px 18px;white-space:nowrap;font-size:14px}.nav a:hover{background:var(--blue)}
+.hero{background:linear-gradient(110deg,#e8f2ff,#d9eaff);overflow:hidden}.heroin{max-width:1200px;min-height:300px;margin:auto;padding:45px 25px;display:flex;align-items:center;justify-content:space-between;gap:20px}.hero-copy{max-width:560px}.eyebrow{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1.6px;font-size:12px}.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.05;margin:13px 0;color:var(--navy)}.hero h1 span{color:#e7352b}.hero p{color:#4d607d;line-height:1.6;max-width:490px}.cta{display:inline-block;background:#e7352b;color:#fff;padding:13px 23px;border-radius:30px;font-weight:800;margin-top:9px}.hero-art{width:min(38%,390px);height:220px;border-radius:28px;background:linear-gradient(140deg,#fff,#c5dcff);display:grid;place-items:center;font-size:100px;box-shadow:0 15px 35px #2457a522}
+.wrap{max-width:1200px;margin:auto;padding:42px 22px}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:20px;gap:15px}.sectionhead h2{margin:0;color:var(--navy);font-size:27px}.sectionhead p{margin:7px 0 0;color:var(--muted);font-size:14px}
+.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 5px 18px #14233b08}.product-image{height:190px;background:#f0f4fa;display:flex;align-items:center;justify-content:center;overflow:hidden}.product-image img{width:100%;height:100%;object-fit:contain;padding:12px}.cardbody{padding:15px}.card h3{margin:0 0 8px;font-size:17px}.desc{color:var(--muted);font-size:13px;line-height:1.5;min-height:38px}.price{font-size:18px;font-weight:800;color:#d92f27;margin:12px 0}.actions{display:flex;gap:8px}.btn{border:0;border-radius:8px;padding:11px 12px;font-weight:700;font-size:13px;flex:1;text-align:center}.btn-primary{background:var(--blue);color:white}.btn-outline{background:#eaf1ff;color:var(--navy)}
+.features{background:#e9f3ff;border-radius:14px;display:grid;grid-template-columns:repeat(4,1fr);padding:18px 8px;margin-top:30px}.feature{text-align:center;border-right:1px solid #b8cce9;padding:5px 10px;color:var(--navy);font-weight:700}.feature:last-child{border:0}.feature span{display:block;font-size:12px;color:var(--muted);font-weight:400;margin-top:5px}
+.info-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:17px}.panel{border:1px solid var(--line);border-radius:13px;padding:21px;background:white}.panel h3{margin:0 0 12px;color:var(--navy)}.panel p,.panel li{color:var(--muted);font-size:14px;line-height:1.65}.panel ul{padding-left:18px;margin:0}
+.contact{background:var(--navy);color:white;border-radius:15px;padding:30px;text-align:center}.contact p{color:#d6e3f8;line-height:1.6}.contact .btn{display:inline-block;flex:none;background:#fff;color:var(--navy);padding:12px 22px}
+footer{background:#071d40;color:#dce7f8;text-align:center;padding:26px 15px;font-size:13px;line-height:2}footer a{text-decoration:underline;margin:0 8px}
+@media(max-width:850px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.header{flex-wrap:wrap}.search{order:3;max-width:none;flex-basis:100%}.info-grid{grid-template-columns:1fr 1fr}.hero-art{width:32%;font-size:75px}}
+@media(max-width:560px){.brandname{font-size:19px}.brand{min-width:0}.header-actions{font-size:13px}.heroin{padding:35px 20px;min-height:0}.hero-art{display:none}.products{grid-template-columns:1fr 1fr;gap:10px}.product-image{height:145px}.cardbody{padding:11px}.card h3{font-size:15px}.desc{font-size:12px}.actions{flex-direction:column}.features{grid-template-columns:1fr 1fr;gap:14px}.feature:nth-child(2){border:0}.info-grid{grid-template-columns:1fr}.wrap{padding:32px 14px}.navin{padding:0 8px}.nav a{padding:13px 12px}}
+</style>
 </head>
 <body>
-  <div class="top">Welcome to our independent online store</div>
-  <header>
-    <a class="logo" href="#home">MY <span>STORE</span></a>
-    <nav>
-      <a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a>
-    </nav>
-  </header>
+<div class="topline">Welcome to My Shopping Store · Independent online seller</div>
+<header class="header">
+  <a class="brand" href="#home" aria-label="My Shopping Store home">
+    <div class="brandmark">🛍</div>
+    <div><div class="brandname">My <span>Shopping</span> Store</div><div class="tagline">Shop Smart · Live Better</div></div>
+  </a>
+  <form class="search" onsubmit="event.preventDefault(); document.getElementById('products').scrollIntoView();">
+    <input aria-label="Search products" placeholder="Search products..."><button aria-label="Search">⌕</button>
+  </form>
+  <div class="header-actions">☎ <a href="tel:9973991384">Call Us</a></div>
+</header>
+<nav class="nav"><div class="navin">
+  <a href="#home">⌂ Home</a><a href="#products">All Products</a><a href="#about">About Us</a><a href="#contact">Contact Us</a><a href="#shipping">Shipping Info</a><a href="#returns">Returns</a><a href="#privacy">Privacy</a>
+</div></nav>
+<main>
+<section class="hero" id="home"><div class="heroin">
+  <div class="hero-copy"><div class="eyebrow">Welcome to our store</div><h1>Everyday Products<br><span>Made Easy to Shop</span></h1><p>Explore our product selection and contact us to confirm current availability, product details and final price.</p><a class="cta" href="#products">Explore Products →</a></div>
+  <div class="hero-art" aria-label="Shopping bags illustration">🛍️</div>
+</div></section>
 
-  <main>
-    <section class="hero" id="home">
-      <small>Our online store</small>
-      <h1>Find products for everyday life</h1>
-      <p>Browse our product collection. Check product details and contact us to confirm availability, price and ordering.</p>
-      <a class="btn" href="#products">Explore Products</a>
-    </section>
+<section class="wrap" id="products">
+  <div class="sectionhead"><div><h2>Our Products</h2><p>Replace sample product details and photos with items you actually sell.</p></div></div>
+  <div class="products">
+    <article class="card"><div class="product-image"><img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=600&q=80" alt="Mobile phone product photo"></div><div class="cardbody"><h3>Mobile Phone</h3><div class="desc">Add the actual model, specifications and condition.</div><div class="price">Price: Contact us</div><div class="actions"><a class="btn btn-primary" href="tel:9973991384">Enquire</a></div></div></article>
+    <article class="card"><div class="product-image"><img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=600&q=80" alt="Wireless earbuds product photo"></div><div class="cardbody"><h3>Wireless Earbuds</h3><div class="desc">Add the actual brand, features and warranty details.</div><div class="price">Price: Contact us</div><div class="actions"><a class="btn btn-primary" href="tel:9973991384">Enquire</a></div></div></article>
+    <article class="card"><div class="product-image"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Wrist watch product photo"></div><div class="cardbody"><h3>Wrist Watch</h3><div class="desc">Add the actual product description and options.</div><div class="price">Price: Contact us</div><div class="actions"><a class="btn btn-primary" href="tel:9973991384">Enquire</a></div></div></article>
+    <article class="card"><div class="product-image"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80" alt="Handbag product photo"></div><div class="cardbody"><h3>Handbag</h3><div class="desc">Add the actual material, size and colour options.</div><div class="price">Price: Contact us</div><div class="actions"><a class="btn btn-primary" href="tel:9973991384">Enquire</a></div></div></article>
+  </div>
+  <div class="features"><div class="feature">Product Details<span>Clear product information</span></div><div class="feature">Order Enquiries<span>Contact us before ordering</span></div><div class="feature">Delivery Information<span>Confirm delivery terms</span></div><div class="feature">Customer Help<span>Direct store contact</span></div></div>
+</section>
 
-    <section class="wrap" id="products">
-      <div class="section-head">
-        <div><h2>Featured Products</h2><p class="sub">Replace these sample items with products you actually sell.</p></div>
-      </div>
-      <div class="grid">
-        <article class="product">
-          <div class="photo">Add product photo</div>
-          <div class="details"><h3>Product Name 1</h3><p>Write an accurate description, size, colour or key details.</p><div class="price">₹ Add price</div><a class="btn buy" href="tel:9973991384">Enquire / Order</a></div>
-        </article>
-        <article class="product">
-          <div class="photo">Add product photo</div>
-          <div class="details"><h3>Product Name 2</h3><p>Write an accurate description, size, colour or key details.</p><div class="price">₹ Add price</div><a class="btn buy" href="tel:9973991384">Enquire / Order</a></div>
-        </article>
-        <article class="product">
-          <div class="photo">Add product photo</div>
-          <div class="details"><h3>Product Name 3</h3><p>Write an accurate description, size, colour or key details.</p><div class="price">₹ Add price</div><a class="btn buy" href="tel:9973991384">Enquire / Order</a></div>
-        </article>
-        <article class="product">
-          <div class="photo">Add product photo</div>
-          <div class="details"><h3>Product Name 4</h3><p>Write an accurate description, size, colour or key details.</p><div class="price">₹ Add price</div><a class="btn buy" href="tel:9973991384">Enquire / Order</a></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="wrap" id="about">
-      <h2>About Our Store</h2>
-      <p class="sub">We are an independent seller. Add your real business background, the products you sell, and the areas you serve. Do not claim to represent another company or marketplace unless you are authorised to do so.</p>
-    </section>
-
-    <section class="wrap">
-      <div class="info-grid">
-        <div class="info"><h3>Shipping & Delivery</h3><p>Publish your actual delivery areas, charges, dispatch time and delivery estimates here.</p></div>
-        <div class="info"><h3>Returns & Refunds</h3><p>Explain your real return eligibility, time limits, refund method and process here.</p></div>
-        <div class="info"><h3>Privacy</h3><p>Explain what customer information you collect, how you use it and how customers can contact you about it.</p></div>
-      </div>
-    </section>
-
-    <section class="wrap" id="contact">
-      <div class="contact">
-        <h2>Contact Our Store</h2>
-        <p>For product questions and orders, contact our store directly.</p>
-        <a class="btn" href="tel:9973991384">Call 9973991384</a>
-        <p>Business email: Add your real business email<br>Business address: Add your real business address</p>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div>MY STORE · Independent Online Store</div>
-    <div><a href="#about">About</a><a href="#contact">Contact</a><a href="#products">Products</a></div>
-    <div>© 2026 My Store. All rights reserved.</div>
-  </footer>
+<section class="wrap" id="about"><div class="info-grid">
+  <div class="panel"><h3>About Our Store</h3><p>My Shopping Store is an independent online store. Add your real business introduction, the product categories you sell and the locations you serve. Do not claim affiliation with another company or marketplace unless you have permission.</p></div>
+  <div class="panel" id="shipping"><h3>Shipping & Delivery</h3><p>Enter your actual shipping locations, delivery charges, dispatch timelines and delivery estimates before publishing this policy.</p></div>
+  <div class="panel" id="returns"><h3>Returns & Refunds</h3><p>Enter your actual return window, eligible product conditions, refund method and customer process. Do not publish terms you cannot honour.</p></div>
+</div></section>
+<section class="wrap" id="privacy"><div class="info-grid">
+  <div class="panel"><h3>Privacy Policy</h3><p>Describe what customer information you collect, why you collect it, how it is used, and how customers can request help about their information.</p></div>
+  <div class="panel"><h3>Terms & Conditions</h3><p>Describe your actual ordering, payment, cancellation, pricing and product availability terms.</p></div>
+  <div class="panel"><h3>Business Information</h3><p>Business name: Add your real legal or trading name.<br>Address: Add your real business address.<br>Email: Add your working business email.</p></div>
+</div></section>
+<section class="wrap" id="contact"><div class="contact"><h2>Contact Our Store</h2><p>For product details, availability and order enquiries, contact us directly.</p><a class="btn" href="tel:9973991384">Call 9973991384</a></div></section>
+</main>
+<footer><strong>My Shopping Store</strong><br><a href="#about">About Us</a><a href="#shipping">Shipping</a><a href="#returns">Returns</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a><br>© 2026 My Shopping Store. All rights reserved.</footer>
 </body>
 </html>
