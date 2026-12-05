@@ -1,76 +1,352 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Browse products from My Shopping Store. Contact us to confirm product availability and place an order.">
-<title>My Shopping Store | Online Shopping</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Priyanka Cosmetics | Online Shopping</title>
+
+<meta name="description" content="Shop cosmetics, makeup, skincare and beauty products at Priyanka Cosmetics.">
+
 <style>
-:root{--navy:#092b61;--blue:#0756c9;--orange:#ff7a00;--ink:#14233b;--muted:#64748b;--line:#e4eaf3;--bg:#f5f8fd}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
-a{text-decoration:none;color:inherit}button{font:inherit;cursor:pointer}
-.topline{background:var(--navy);color:white;text-align:center;padding:8px 12px;font-size:13px}
-.header{max-width:1200px;margin:auto;padding:16px 22px;display:flex;align-items:center;gap:24px;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:10px;min-width:220px}.brandmark{width:48px;height:48px;border-radius:14px;background:linear-gradient(145deg,#ff9a18,#ff6a00);display:grid;place-items:center;color:#fff;font-size:27px;box-shadow:0 5px 14px #ff9a1844}
-.brandname{font-size:23px;font-weight:800;line-height:1.05;color:var(--navy)}.brandname span{color:var(--orange)}.tagline{font-size:11px;color:var(--muted);margin-top:5px}
-.search{flex:1;display:flex;max-width:430px;border:1px solid #d7dfec;border-radius:9px;overflow:hidden}.search input{border:0;outline:0;padding:12px;width:100%;font-size:14px}.search button{border:0;background:var(--blue);color:#fff;padding:0 17px;font-size:19px}
-.header-actions{font-weight:700;color:var(--navy);white-space:nowrap}
-.nav{background:var(--navy);color:white}.navin{max-width:1200px;margin:auto;padding:0 22px;display:flex;gap:0;overflow:auto}.nav a{padding:15px 18px;white-space:nowrap;font-size:14px}.nav a:hover{background:var(--blue)}
-.hero{background:linear-gradient(110deg,#e8f2ff,#d9eaff);overflow:hidden}.heroin{max-width:1200px;min-height:300px;margin:auto;padding:45px 25px;display:flex;align-items:center;justify-content:space-between;gap:20px}.hero-copy{max-width:560px}.eyebrow{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1.6px;font-size:12px}.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.05;margin:13px 0;color:var(--navy)}.hero h1 span{color:#e7352b}.hero p{color:#4d607d;line-height:1.6;max-width:490px}.cta{display:inline-block;background:#e7352b;color:#fff;padding:13px 23px;border-radius:30px;font-weight:800;margin-top:9px}.hero-art{width:min(38%,390px);height:220px;border-radius:28px;background:linear-gradient(140deg,#fff,#c5dcff);display:grid;place-items:center;font-size:100px;box-shadow:0 15px 35px #2457a522}
-.wrap{max-width:1200px;margin:auto;padding:42px 22px}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:20px;gap:15px}.sectionhead h2{margin:0;color:var(--navy);font-size:27px}.sectionhead p{margin:7px 0 0;color:var(--muted);font-size:14px}
-.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 5px 18px #14233b08}.product-image{height:190px;background:#f0f4fa;display:flex;align-items:center;justify-content:center;overflow:hidden}.product-image img{width:100%;height:100%;object-fit:contain;padding:12px}.cardbody{padding:15px}.card h3{margin:0 0 8px;font-size:17px}.desc{color:var(--muted);font-size:13px;line-height:1.5;min-height:38px}.price{font-size:18px;font-weight:800;color:#d92f27;margin:12px 0}.actions{display:flex;gap:8px}.btn{border:0;border-radius:8px;padding:11px 12px;font-weight:700;font-size:13px;flex:1;text-align:center}.btn-primary{background:var(--blue);color:white}.btn-outline{background:#eaf1ff;color:var(--navy)}
-.features{background:#e9f3ff;border-radius:14px;display:grid;grid-template-columns:repeat(4,1fr);padding:18px 8px;margin-top:30px}.feature{text-align:center;border-right:1px solid #b8cce9;padding:5px 10px;color:var(--navy);font-weight:700}.feature:last-child{border:0}.feature span{display:block;font-size:12px;color:var(--muted);font-weight:400;margin-top:5px}
-.info-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:17px}.panel{border:1px solid var(--line);border-radius:13px;padding:21px;background:white}.panel h3{margin:0 0 12px;color:var(--navy)}.panel p,.panel li{color:var(--muted);font-size:14px;line-height:1.65}.panel ul{padding-left:18px;margin:0}
-.contact{background:var(--navy);color:white;border-radius:15px;padding:30px;text-align:center}.contact p{color:#d6e3f8;line-height:1.6}.contact .btn{display:inline-block;flex:none;background:#fff;color:var(--navy);padding:12px 22px}
-footer{background:#071d40;color:#dce7f8;text-align:center;padding:26px 15px;font-size:13px;line-height:2}footer a{text-decoration:underline;margin:0 8px}
-@media(max-width:850px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.header{flex-wrap:wrap}.search{order:3;max-width:none;flex-basis:100%}.info-grid{grid-template-columns:1fr 1fr}.hero-art{width:32%;font-size:75px}}
-@media(max-width:560px){.brandname{font-size:19px}.brand{min-width:0}.header-actions{font-size:13px}.heroin{padding:35px 20px;min-height:0}.hero-art{display:none}.products{grid-template-columns:1fr 1fr;gap:10px}.product-image{height:145px}.cardbody{padding:11px}.card h3{font-size:15px}.desc{font-size:12px}.actions{flex-direction:column}.features{grid-template-columns:1fr 1fr;gap:14px}.feature:nth-child(2){border:0}.info-grid{grid-template-columns:1fr}.wrap{padding:32px 14px}.navin{padding:0 8px}.nav a{padding:13px 12px}}
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family:Arial,sans-serif;
+}
+
+body{
+ background:#fff8fa;
+ color:#333;
+}
+
+header{
+ background:#742d50;
+ color:white;
+ padding:20px;
+ text-align:center;
+}
+
+header h1{
+ font-family:Georgia,serif;
+ font-size:30px;
+}
+
+header p{
+ margin-top:5px;
+}
+
+nav{
+ background:#f4dce7;
+ padding:15px;
+ text-align:center;
+}
+
+nav a{
+ color:#742d50;
+ text-decoration:none;
+ margin:10px;
+ font-weight:bold;
+}
+
+.hero{
+ background:linear-gradient(120deg,#f8dce8,#fff1f5);
+ padding:65px 20px;
+ text-align:center;
+}
+
+.hero h2{
+ color:#742d50;
+ font-size:38px;
+ margin-bottom:15px;
+}
+
+.hero p{
+ margin-bottom:20px;
+}
+
+.btn{
+ display:inline-block;
+ background:#742d50;
+ color:white;
+ padding:12px 25px;
+ border-radius:5px;
+ text-decoration:none;
+ border:none;
+ cursor:pointer;
+}
+
+section{
+ padding:40px 20px;
+}
+
+.section-title{
+ text-align:center;
+ color:#742d50;
+ margin-bottom:30px;
+ font-size:29px;
+}
+
+.categories{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:15px;
+}
+
+.category{
+ background:white;
+ padding:25px 10px;
+ text-align:center;
+ border-radius:10px;
+ box-shadow:0 2px 10px #ead5df;
+}
+
+.category h3{
+ color:#742d50;
+}
+
+.products{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+}
+
+.product{
+ background:white;
+ border-radius:10px;
+ overflow:hidden;
+ box-shadow:0 2px 10px #ead5df;
+ text-align:center;
+ padding-bottom:20px;
+}
+
+.product img{
+ width:100%;
+ height:190px;
+ object-fit:cover;
+ background:#f7e5ed;
+}
+
+.product h3{
+ margin:12px;
+ color:#742d50;
+}
+
+.product p{
+ margin:8px;
+ color:#666;
+}
+
+.product button{
+ background:#742d50;
+ color:white;
+ border:0;
+ padding:10px 18px;
+ border-radius:5px;
+ cursor:pointer;
+}
+
+.cart{
+ background:#f8e8ef;
+ text-align:center;
+ border-radius:10px;
+ max-width:600px;
+ margin:auto;
+}
+
+.cart h2{
+ color:#742d50;
+ margin-bottom:15px;
+}
+
+#cartItems{
+ margin:15px;
+}
+
+footer{
+ background:#57223e;
+ color:white;
+ padding:30px 15px;
+ text-align:center;
+}
+
+footer p{
+ margin:8px;
+}
+
+@media(max-width:650px){
+ .products,.categories{
+  grid-template-columns:repeat(2,1fr);
+ }
+ .hero h2{
+  font-size:29px;
+ }
+ nav a{
+  display:inline-block;
+ }
+}
+
+@media(max-width:400px){
+ .products,.categories{
+  grid-template-columns:1fr;
+ }
+}
 </style>
 </head>
-<body>
-<div class="topline">Welcome to My Shopping Store · Independent online seller</div>
-<header class="header">
-  <a class="brand" href="#home" aria-label="My Shopping Store home">
-    <div class="brandmark">🛍</div>
-    <div><div class="brandname">My <span>Shopping</span> Store</div><div class="tagline">Shop Smart · Live Better</div></div>
-  </a>
-  <form class="search" onsubmit="event.preventDefault(); document.getElementById('products').scrollIntoView();">
-    <input aria-label="Search products" placeholder="Search products..."><button aria-label="Search">⌕</button>
-  </form>
-  <div class="header-actions">☎ <a href="tel:9973991384">Call Us</a></div>
-</header>
-<nav class="nav"><div class="navin">
-  <a href="#home">⌂ Home</a><a href="#products">All Products</a><a href="#about">About Us</a><a href="#contact">Contact Us</a><a href="#shipping">Shipping Info</a><a href="#returns">Returns</a><a href="#privacy">Privacy</a>
-</div></nav>
-<main>
-<section class="hero" id="home"><div class="heroin">
-  <div class="hero-copy"><div class="eyebrow">Welcome to our store</div><h1>Everyday Products<br><span>Made Easy to Shop</span></h1><p>Explore our product selection and contact us to confirm current availability, product details and final price.</p><a class="cta" href="#products">Explore Products →</a></div>
-  <div class="hero-art" aria-label="Shopping bags illustration">🛍️</div>
-</div></section>
 
-<section class="wrap" id="products">
-  <div class="sectionhead"><div><h2>Our Products</h2><p>Replace sample product details and photos with items you actually sell.</p></div></div>
-  <div class="products">
-    <article class="card"><div class="product-image"><img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=600&q=80" alt="Mobile phone product photo"></div><div class="cardbody"><h3>Mobile Phone</h3><div class="desc">Add the actual model, specifications and condition.</div><div class="price">Price: Contact us</div><div class="actions"><a class="btn btn-primary" href="tel:9973991384">Enquire</a></div></div></article>
-    <article class="card"><div class="product-image"><img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=600&q=80" alt="Wireless earbuds product photo"></div><div class="cardbody"><h3>Wireless Earbuds</h3><div class="desc">Add the actual brand, features and warranty details.</div><div class="price">Price: Contact us</div><div class="actions"><a class="btn btn-primary" href="tel:9973991384">Enquire</a></div></div></article>
-    <article class="card"><div class="product-image"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Wrist watch product photo"></div><div class="cardbody"><h3>Wrist Watch</h3><div class="desc">Add the actual product description and options.</div><div class="price">Price: Contact us</div><div class="actions"><a class="btn btn-primary" href="tel:9973991384">Enquire</a></div></div></article>
-    <article class="card"><div class="product-image"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80" alt="Handbag product photo"></div><div class="cardbody"><h3>Handbag</h3><div class="desc">Add the actual material, size and colour options.</div><div class="price">Price: Contact us</div><div class="actions"><a class="btn btn-primary" href="tel:9973991384">Enquire</a></div></div></article>
-  </div>
-  <div class="features"><div class="feature">Product Details<span>Clear product information</span></div><div class="feature">Order Enquiries<span>Contact us before ordering</span></div><div class="feature">Delivery Information<span>Confirm delivery terms</span></div><div class="feature">Customer Help<span>Direct store contact</span></div></div>
+<body>
+
+<header>
+<h1>Priyanka Cosmetics</h1>
+<p>Beauty • Makeup • Personal Care</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#products">Products</a>
+<a href="#cart">My Cart</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>Welcome to Priyanka Cosmetics</h2>
+<p>Discover Beauty and Personal Care Products</p>
+<a href="#products" class="btn">Shop Now</a>
+</div>
+
+<section id="categories">
+<h2 class="section-title">Shop By Category</h2>
+
+<div class="categories">
+<div class="category">
+<h3>💄 Makeup</h3>
+<p>Makeup Products</p>
+</div>
+
+<div class="category">
+<h3>🌸 Skin Care</h3>
+<p>Skincare Products</p>
+</div>
+
+<div class="category">
+<h3>✨ Hair Care</h3>
+<p>Hair Care Products</p>
+</div>
+</div>
 </section>
 
-<section class="wrap" id="about"><div class="info-grid">
-  <div class="panel"><h3>About Our Store</h3><p>My Shopping Store is an independent online store. Add your real business introduction, the product categories you sell and the locations you serve. Do not claim affiliation with another company or marketplace unless you have permission.</p></div>
-  <div class="panel" id="shipping"><h3>Shipping & Delivery</h3><p>Enter your actual shipping locations, delivery charges, dispatch timelines and delivery estimates before publishing this policy.</p></div>
-  <div class="panel" id="returns"><h3>Returns & Refunds</h3><p>Enter your actual return window, eligible product conditions, refund method and customer process. Do not publish terms you cannot honour.</p></div>
-</div></section>
-<section class="wrap" id="privacy"><div class="info-grid">
-  <div class="panel"><h3>Privacy Policy</h3><p>Describe what customer information you collect, why you collect it, how it is used, and how customers can request help about their information.</p></div>
-  <div class="panel"><h3>Terms & Conditions</h3><p>Describe your actual ordering, payment, cancellation, pricing and product availability terms.</p></div>
-  <div class="panel"><h3>Business Information</h3><p>Business name: Add your real legal or trading name.<br>Address: Add your real business address.<br>Email: Add your working business email.</p></div>
-</div></section>
-<section class="wrap" id="contact"><div class="contact"><h2>Contact Our Store</h2><p>For product details, availability and order enquiries, contact us directly.</p><a class="btn" href="tel:9973991384">Call 9973991384</a></div></section>
-</main>
-<footer><strong>My Shopping Store</strong><br><a href="#about">About Us</a><a href="#shipping">Shipping</a><a href="#returns">Returns</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a><br>© 2026 My Shopping Store. All rights reserved.</footer>
+<section id="products">
+<h2 class="section-title">Our Products</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="https://placehold.co/400x300/f5dce7/742d50?text=Beauty+Product" alt="Beauty product">
+<h3>Beauty Product 1</h3>
+<p>Update product description</p>
+<p>Price: ₹ Add Price</p>
+<button onclick="addCart('Beauty Product 1')">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://placehold.co/400x300/f5dce7/742d50?text=Skin+Care" alt="Skin care">
+<h3>Skin Care Product</h3>
+<p>Update product description</p>
+<p>Price: ₹ Add Price</p>
+<button onclick="addCart('Skin Care Product')">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://placehold.co/400x300/f5dce7/742d50?text=Makeup" alt="Makeup">
+<h3>Makeup Product</h3>
+<p>Update product description</p>
+<p>Price: ₹ Add Price</p>
+<button onclick="addCart('Makeup Product')">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<section id="cart">
+<div class="cart">
+<h2>🛒 My Shopping Cart</h2>
+<div id="cartItems">Your cart is empty.</div>
+<p id="cartCount">Total Items: 0</p>
+<button class="btn" onclick="checkout()">Place Order</button>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+<p style="text-align:center;max-width:700px;margin:auto">
+Priyanka Cosmetics is an independently operated cosmetics
+and personal-care retail business. We offer beauty and
+personal-care products to customers through our online store.
+</p>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+<p style="text-align:center">
+Business Name: Priyanka Cosmetics
+<br><br>
+Email: Add Your Business Email
+<br><br>
+Phone: Add Your Business Phone Number
+</p>
+</section>
+
+<footer>
+<h3>Priyanka Cosmetics</h3>
+<p>Online Cosmetics Shopping Store</p>
+<p>© 2026 Priyanka Cosmetics. All Rights Reserved.</p>
+</footer>
+
+<script>
+let cart=[];
+
+function addCart(name){
+ cart.push(name);
+ showCart();
+}
+
+function showCart(){
+ let box=document.getElementById("cartItems");
+
+ box.innerHTML="";
+
+ cart.forEach(function(item,index){
+  box.innerHTML+=
+   "<p>"+item+
+   ' <button onclick="removeCart('+index+')">Remove</button></p>';
+ });
+
+ if(cart.length===0){
+  box.innerHTML="Your cart is empty.";
+ }
+
+ document.getElementById("cartCount").innerText=
+ "Total Items: "+cart.length;
+}
+
+function removeCart(index){
+ cart.splice(index,1);
+ showCart();
+}
+
+function checkout(){
+ if(cart.length===0){
+  alert("Please add products to your cart.");
+  return;
+ }
+
+ alert("Your selected products: "+cart.join(", ")+
+ "\nPlease add your real order contact details before accepting orders.");
+}
+</script>
+
 </body>
 </html>
